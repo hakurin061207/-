@@ -14,7 +14,7 @@
 
 ## 📂 目录结构 (Workspace Structure)
 
-假定你的工作空间为 `~/my_car_ws`，核心结构如下：
+工作空间为 `~/my_car_ws`，核心结构如下：
 
 ```text
 my_car_ws/
@@ -46,7 +46,7 @@ cd ~/my_car_ws
 colcon build
 source install/setup.bash
 ```
-
+我已经将上述提到的功能实现了，现在我想给这辆小车多加一些功能，我需要你评估可行性。上面加装一个雷达，利用雷达构建全局代价地图，对于未经过的地区
 ### 2. 运行仿真场景
 
 本项目提供了集成了物理环境、模型加载与控制算法的一键启动脚本：
@@ -99,5 +99,5 @@ source install/setup.bash
    *注意：如果能 `echo` 到数据但节点不响应，可能是 QoS（服务质量）策略不匹配。可以在 `whisker_controller.py` 的订阅者中引入 `SensorDataQoS` (Best Effort)。*
 
 ---
-**Author**: [你的名字/昵称]  
-**Date**: [202X年X月]
+**Author**: []  
+**Date**: [2026.5.27]

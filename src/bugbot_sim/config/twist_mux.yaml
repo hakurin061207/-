@@ -1,0 +1,11 @@
+twist_mux:
+  ros__parameters:
+    topics:
+      nav_cmd:
+        topic: cmd_vel_nav
+        timeout: 0.5
+        priority: 10
+      tactile_cmd:
+        topic: cmd_vel_tactile
+        timeout: 0.2
+        priority: 200
